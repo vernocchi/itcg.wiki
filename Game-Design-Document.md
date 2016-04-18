@@ -46,7 +46,7 @@ Il gioco ha principalmente 6 tipi di bonus, divisi in 3 parti:
 La storia è ambientata nel futuro. La terra è minacciata da un invasione aliena e solo tu e i tuoi compagni potete salvarla. Ma attenzione: l’alieno è in grado di mutare forma e confondersi con gli esseri umani, sarai in grado di salvare la terra risparmiando i tuoi compagni?
 
 ## 7. IL GIOCO
-All’apertura del gioco compare il menù iniziale in cui saranno selezionabili 2 opzioni: INIZIO PARTITA e CREDITI. In alto a destra si può attivare o disattivare il volume.
+All’apertura del gioco compare il menù iniziale in cui saranno selezionabili 2 opzioni: INIZIO PARTITA e CREDITI. In alto a destra si può attivare o disattivare il volume e in alto a sinistra il tasto per tornare alla schermata inziale del pc.
 Con il tasto INIZIO PARTITA si avvia la schermata di assegnazione dei personaggi che avverrà nel seguente modo: 
 - Apparirà una schermata a 4 sezioni, ogni sezione contiene l’immagine del un personaggio.
 - Il gioco dirà di chiudere gli occhi a tutti i giocatori tranne al giocatore 1.
@@ -60,9 +60,13 @@ Ci sono tre conclusioni possibili:
 - Quando l'alieno uccide tutti i soldati, il gioco finirà con la vittoria dell'alieno;
 - Allo scadere dei 4 minuti, con la vittoria dell'alieno;
 
-Alla fine della partita si verrà reindirizzati al menù principale dove sarà possibili avviare una nuova partita.  
+Alla fine della partita si verrà reindirizzati al menù principale dove sarà possibile avviare una nuova partita o uscire dal gioco.
 
-Con il tasto CREDITI saranno visualizzati tutti i partecipanti alla creazione del gioco: il team di grafica, di         design e di programmazione.
+Durante la partita sarà possibile interrompere il gioco attraverso il menù di pausa (tasto collocato in alto a sinistra) dove sarà possibile attivare o disattivare l'audio ed uscire dalla partita.
+
+Con il tasto CREDITI saranno visualizzati tutti i partecipanti alla creazione del gioco: il team di grafica, di design e di programmazione.
+
+
    
 
 
