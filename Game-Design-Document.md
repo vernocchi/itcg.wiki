@@ -9,7 +9,7 @@
 
 ## 1. IL CONCETTO DI GIOCO
 Il gioco è uno sparatutto in 2D su piattaforma fissa per 4 giocatori (obbligatori) su schermo unico. Oltre all’abilità nello sparare, saltare o evitare i colpi, questo gioco richiede una componente di dialogo fra i giocatori i quali, non essendo a conoscenza dell’identità altrui, dovranno identificare i vari personaggi nel minor tempo possibile.
-USP= Il gioco sarà acquistabile presso il sito www.titolo.com. 
+USP= Il gioco sarà acquistabile presso il sito www.thetraitor.com. 
 
 ## 2. MARKETING E REQUISITI TECNICI
 Il gioco è indirizzato ad un pubblico di tutte le età (a partire da un minimo di 12 anni).
@@ -42,13 +42,14 @@ BONUS LIVELLO 3 (appaiono al terzo minuto di gioco)
 
 ## 6. TRAMA
 La storia è ambientata nel futuro. La terra è minacciata da un invasione aliena e solo tu e i tuoi compagni potete salvarla. Ma attenzione: l’alieno è in grado di mutare forma e confondersi con gli esseri umani, sarai in grado di salvare la terra risparmiando i tuoi compagni?
-7.  IL GIOCO
-All’apertura del gioco compare il menù iniziale in cui saranno selezionabili 2 opzioni: INIZIO PARTITA e CREDITI. In alto a destra si può attivare o disattivare il volume. 
+
+## 7. IL GIOCO
+All’apertura del gioco compare il menù iniziale in cui saranno selezionabili 2 opzioni: INIZIO PARTITA e CREDITI. In alto a destra si può attivare o disattivare il volume.
 Con il tasto INIZIO PARTITA si avvia la schermata di assegnazione dei personaggi che avverrà nel seguente modo: 
-•	apparirà una schermata a 4 sezioni, ogni sezione contiene l’immagine del un personaggio.
-•	 Il gioco dirà di chiudere gli occhi a tutti i giocatori tranne al giocatore 1.
-•	dopo un countdown di 3 secondi apparirà il ruolo del giocatore che rimarrà a video per 3   secondi allo scadere dei quali sarà richiesto al giocatore 1 di chiudere gli occhi con un segnale acustico e verrà oscurata la prima sezione, in modo da non far più vedere il suo ruolo.
-•	 Il segnale acustico servirà anche come segnale per il giocatore 2 che dovrà aprire gli occhi. Si proseguirà così fino alla fine dei giocatori.
+- Apparirà una schermata a 4 sezioni, ogni sezione contiene l’immagine del un personaggio.
+- Il gioco dirà di chiudere gli occhi a tutti i giocatori tranne al giocatore 1.
+- Dopo un countdown di 3 secondi apparirà il ruolo del giocatore che rimarrà a video per 3 secondi allo scadere dei     quali sarà richiesto al giocatore 1 di chiudere gli occhi con un segnale acustico e verrà oscurata la prima sezione, in modo da non far più vedere il suo ruolo.
+- Il segnale acustico servirà anche come segnale per il giocatore 2 che dovrà aprire gli occhi. Si proseguirà così fino alla fine dei giocatori.
 Terminata l’assegnazione, il gioco avrà inizio. Per giocare è fondamentale la collaborazione tra i     membri della stessa fazione, ma al tempo stesso l’alieno non deve farsi scoprire. La partita dura   4 minuti oppure fino all’uccisione dell’alieno; la mappa è casuale fra tre ambienti: deserto,   vulcano o nuvole.
 Con il tasto CREDITI saranno visualizzati tutti i partecipanti alla creazione del gioco: il team di grafica, di          design e di programmazione.   
 
