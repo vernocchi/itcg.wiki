@@ -35,11 +35,15 @@ Il gioco ha principalmente 6 tipi di bonus, divisi in 3 parti:
 2. Aumento velocità: Bonus che aumenta la velocità del personaggio per 30 secondi;
 
 **BONUS LIVELLO 2** (appaiono al secondo minuto di gioco)
+
 1. Immortalità: Bonus che rende immune il personaggio per 30 secondi;
+
 2. Vita extra: Bonus che permette al personaggio di ritornare in vita se viene colpito;
 
 **BONUS LIVELLO 3** (appaiono al terzo minuto di gioco)
+
 1. Mitraglia: Bonus che potenzia l’arma per 5 secondi: questa sparerà colpi a raffica e non a tempo;
+
 2. Proiettili perforanti: Bonus che potenzia l’arma: i colpi sparati saranno in grado di attraversare pareti, di proseguire la loro corsa dopo aver colpito un personaggio e di distruggere un proiettile avversario senza essere danneggiato.
 
 ## 6. TRAMA
