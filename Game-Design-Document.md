@@ -56,6 +56,7 @@ Con il tasto INIZIO PARTITA si avvia la schermata di assegnazione dei personaggi
 Terminata l’assegnazione, il gioco avrà inizio. Per giocare è fondamentale la collaborazione tra i membri della stessa fazione, ma al tempo stesso l’alieno non deve farsi scoprire. Sono disponibili 3 mappe diverse con ambientazioni diverse (deserto, nuvole, vulcano) che verranno utilizzate in modo casuale. Ci sono tre conclusioni possibili: 
 - Quando viene ucciso l'alieno, il gioco finirà in automatico con la vittoria dei soldati;
 - Quando l'alieno uccide tutti i soldati, il gioco finirà con la vittoria dell'alieno;
+
 - Allo scadere dei 4 minuti, con la vittoria dell'alieno;
 Alla fine della partita si verrà reindirizzati al menù principale dove sarà possibili avviare una nuova partita.  
 
