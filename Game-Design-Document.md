@@ -29,7 +29,9 @@ Gli obiettivi variano per ogni fazione: lo scopo dei soldati è trovare ed elimi
 Il gioco ha principalmente 6 tipi di bonus, divisi in 3 parti:
 
 **BONUS LIVELLO 1** (appaiono dopo un minuto di gioco)
+
 1. Diminuzione tempo sparo: Bonus che causa una diminuzione di 2 secondi del tempo di sparo dell’arma;
+
 2. Aumento velocità: Bonus che aumenta la velocità del personaggio per 30 secondi;
 
 **BONUS LIVELLO 2** (appaiono al secondo minuto di gioco)
