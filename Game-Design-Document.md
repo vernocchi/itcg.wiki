@@ -29,16 +29,16 @@ Gli obiettivi variano per ogni fazione: lo scopo dei soldati è trovare ed elimi
 Il gioco ha principalmente 6 tipi di bonus, divisi in 3 parti:
 
 BONUS LIVELLO 1 (appaiono dopo un minuto di gioco)
-1)	Diminuzione tempo sparo: Bonus che causa una diminuzione di 2 secondi del tempo di sparo dell’arma;
-2)	Aumento velocità: Bonus che aumenta la velocità del personaggio per 30 secondi;
+1) Diminuzione tempo sparo: Bonus che causa una diminuzione di 2 secondi del tempo di sparo dell’arma;
+2) Aumento velocità: Bonus che aumenta la velocità del personaggio per 30 secondi;
 
 BONUS LIVELLO 2 (appaiono al secondo minuto di gioco)
-1)	Immortalità: Bonus che rende immune il personaggio per 30 secondi;
-2)	Vita extra: Bonus che permette al personaggio di ritornare in vita se viene colpito;
+1) Immortalità: Bonus che rende immune il personaggio per 30 secondi;
+2) Vita extra: Bonus che permette al personaggio di ritornare in vita se viene colpito;
 
 BONUS LIVELLO 3 (appaiono al terzo minuto di gioco)
-1)	Mitraglia: Bonus che potenzia l’arma per 5 secondi: questa sparerà colpi a raffica e non a tempo;
-2)	Proiettili perforanti: Bonus che potenzia l’arma: i colpi sparati saranno in grado di attraversare pareti, di proseguire la loro corsa dopo aver colpito un personaggio e di distruggere un proiettile avversario senza essere danneggiato.
+1) Mitraglia: Bonus che potenzia l’arma per 5 secondi: questa sparerà colpi a raffica e non a tempo;
+2) Proiettili perforanti: Bonus che potenzia l’arma: i colpi sparati saranno in grado di attraversare pareti, di proseguire la loro corsa dopo aver colpito un personaggio e di distruggere un proiettile avversario senza essere danneggiato.
 
 ## 6. TRAMA
 La storia è ambientata nel futuro. La terra è minacciata da un invasione aliena e solo tu e i tuoi compagni potete salvarla. Ma attenzione: l’alieno è in grado di mutare forma e confondersi con gli esseri umani, sarai in grado di salvare la terra risparmiando i tuoi compagni?
@@ -52,7 +52,7 @@ Con il tasto INIZIO PARTITA si avvia la schermata di assegnazione dei personaggi
 - Il segnale acustico servirà anche come segnale per il giocatore 2 che dovrà aprire gli occhi. Si proseguirà così fino alla fine dei giocatori.
 
 Terminata l’assegnazione, il gioco avrà inizio. Per giocare è fondamentale la collaborazione tra i     membri della stessa fazione, ma al tempo stesso l’alieno non deve farsi scoprire. La partita dura   4 minuti oppure fino all’uccisione dell’alieno; la mappa è casuale fra tre ambienti: deserto,   vulcano o nuvole.
-Con il tasto CREDITI saranno visualizzati tutti i partecipanti alla creazione del gioco: il team di grafica, di          design e di programmazione.   
+Con il tasto CREDITI saranno visualizzati tutti i partecipanti alla creazione del gioco: il team di grafica, di         design e di programmazione.   
 
 
 
