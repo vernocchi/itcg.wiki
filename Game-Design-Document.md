@@ -50,6 +50,7 @@ Con il tasto INIZIO PARTITA si avvia la schermata di assegnazione dei personaggi
 - Il gioco dirà di chiudere gli occhi a tutti i giocatori tranne al giocatore 1.
 - Dopo un countdown di 3 secondi apparirà il ruolo del giocatore che rimarrà a video per 3 secondi allo scadere dei     quali sarà richiesto al giocatore 1 di chiudere gli occhi con un segnale acustico e verrà oscurata la prima sezione, in modo da non far più vedere il suo ruolo.
 - Il segnale acustico servirà anche come segnale per il giocatore 2 che dovrà aprire gli occhi. Si proseguirà così fino alla fine dei giocatori.
+
 Terminata l’assegnazione, il gioco avrà inizio. Per giocare è fondamentale la collaborazione tra i     membri della stessa fazione, ma al tempo stesso l’alieno non deve farsi scoprire. La partita dura   4 minuti oppure fino all’uccisione dell’alieno; la mappa è casuale fra tre ambienti: deserto,   vulcano o nuvole.
 Con il tasto CREDITI saranno visualizzati tutti i partecipanti alla creazione del gioco: il team di grafica, di          design e di programmazione.   
 
