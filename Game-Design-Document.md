@@ -14,17 +14,17 @@ USP= Il gioco sarà acquistabile presso il sito www.titolo.com.
 ## 2. MARKETING E REQUISITI TECNICI
 Il gioco è indirizzato ad un pubblico di tutte le età (a partire da un minimo di 12 anni).
 
-3.	CARATTERISTICHE DI GIOCO
+## 3. CARATTERISTICHE DI GIOCO
 Il gioco è un multiplayer su schermo unico per un minimo e un massimo di 4 giocatori. Sono presenti 2 tipi di personaggi: il soldato, il cui obiettivo è trovare ed uccidere l’alieno, e l’alieno, che ha lo scopo di uccidere i soldati.
 L’assegnazione dei ruoli avverrà prima della partita: tutti i giocatori chiuderanno gli occhi e a turno apparirà sullo schermo l’immagine del personaggio con il suo ruolo (soldato o alieno). I giocatori apriranno gli occhi a turno per poter riconoscere il proprio personaggio senza che gli altri scoprano l’identità. 
 I 4 giocatori useranno la stessa tastiera con 3 tasti per il movimento: QWE per il giocatore 1 (“Q” movimento a sinistra, “W” salto, “E” movimento a destra), BNM per il giocatore 2 (“B” movimento a sinistra, “N” salto, “M” movimento a destra), frecce direzionali per il giocatore 3 e 123 del tastierino numerico per il giocatore 4 (“1” movimento a sinistra, “2” salto, “3” movimento a destra). La meccanica dello sparo avverrà automaticamente: ogni personaggio dispone di un timer di 10 secondi allo scadere dei quali l’arma sparerà. Per uccidere basta un colpo ed ogni personaggio ha una sola vita. Nel caso due personaggi si sparino contro, i proiettili (a meno che non siano soggetti a bonus) si distruggeranno a vicenda. La mappa è sviluppata su più livelli.
 
-4.	OBIETTIVI                                                                                                       Gli obiettivi variano per ogni fazione: lo scopo dei soldati è trovare ed eliminare l’alieno nei                              quattro minuti disponibili; lo scopo dell’alieno è uccidere tutti i soldati o sopravvivere per i quattro minuti di gioco. Per raggiungere gli obiettivi tutti i giocatori devono dialogare tra loro o per trovare l’alieno, o per non farsi scoprire.                                                                                                                                                   
+## 4. OBIETTIVI                                                                                                       Gli obiettivi variano per ogni fazione: lo scopo dei soldati è trovare ed eliminare l’alieno nei                              quattro minuti disponibili; lo scopo dell’alieno è uccidere tutti i soldati o sopravvivere per i quattro minuti di gioco. Per raggiungere gli obiettivi tutti i giocatori devono dialogare tra loro o per trovare l’alieno, o per non farsi scoprire.                                                                                                                                                   
 
 
 
 
-5. ENTITA’
+## 5. ENTITA’
 Il gioco ha principalmente 6 tipi di bonus, divisi in 3 parti:
 
 BONUS LIVELLO 1 (appaiono dopo un minuto di gioco)
@@ -39,7 +39,7 @@ BONUS LIVELLO 3 (appaiono al terzo minuto di gioco)
 1)	Mitraglia: Bonus che potenzia l’arma per 5 secondi: questa sparerà colpi a raffica e non a tempo;
 2)	Proiettili perforanti: Bonus che potenzia l’arma: i colpi sparati saranno in grado di attraversare pareti, di proseguire la loro corsa dopo aver colpito un personaggio e di distruggere un proiettile avversario senza essere danneggiato.
 
-6. TRAMA
+## 6. TRAMA
 La storia è ambientata nel futuro. La terra è minacciata da un invasione aliena e solo tu e i tuoi compagni potete salvarla. Ma attenzione: l’alieno è in grado di mutare forma e confondersi con gli esseri umani, sarai in grado di salvare la terra risparmiando i tuoi compagni?
 7.  IL GIOCO
 All’apertura del gioco compare il menù iniziale in cui saranno selezionabili 2 opzioni: INIZIO PARTITA e CREDITI. In alto a destra si può attivare o disattivare il volume. 
