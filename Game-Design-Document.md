@@ -1,32 +1,17 @@
 # IL DOCUMENTO DI DESIGN
 
-# Titolo
-## Sottotitolo
-### Sottotitolissimo
+1. IL CONCETTO DI GIOCO
+2. MARKETING E REQUISITI TECNICI
+3. CARATTERISTICHE DI GIOCO
+4. OBIETTIVI
+5. ENTITA’ (BONUS, ARMI, ECC)
+6. TRAMA
 
-*corsivo*
-**bold**
-
-- Lista
-- Lista
-- Lista
-
-1. Lista
-2. Lista
-3. Lista
-
-1.	IL CONCETTO DI GIOCO
-2.	MARKETING E REQUISITI TECNICI
-3.	CARATTERISTICHE DI GIOCO
-4.	OBIETTIVI
-5.	ENTITA’ (BONUS, ARMI, ECC)
-6.	TRAMA
-
-1.	IL CONCETTO DI GIOCO
+## 1. IL CONCETTO DI GIOCO
 Il gioco è uno sparatutto in 2D su piattaforma fissa per 4 giocatori (obbligatori) su schermo unico. Oltre all’abilità nello sparare, saltare o evitare i colpi, questo gioco richiede una componente di dialogo fra i giocatori i quali, non essendo a conoscenza dell’identità altrui, dovranno identificare i vari personaggi nel minor tempo possibile.
 USP= Il gioco sarà acquistabile presso il sito www.titolo.com. 
 
-2.	MARKETING E REQUISITI TECNICI
+## 2. MARKETING E REQUISITI TECNICI
 Il gioco è indirizzato ad un pubblico di tutte le età (a partire da un minimo di 12 anni).
 
 3.	CARATTERISTICHE DI GIOCO
