@@ -1,4 +1,20 @@
 # IL DOCUMENTO DI DESIGN
+
+# Titolo
+## Sottotitolo
+### Sottotitolissimo
+
+*corsivo*
+**bold**
+
+- Lista
+- Lista
+- Lista
+
+1. Lista
+2. Lista
+3. Lista
+
 1.	IL CONCETTO DI GIOCO
 2.	MARKETING E REQUISITI TECNICI
 3.	CARATTERISTICHE DI GIOCO
