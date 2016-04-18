@@ -9,21 +9,17 @@
 
 ## 1. IL CONCETTO DI GIOCO
 Il gioco è uno sparatutto in 2D su piattaforma fissa per 4 giocatori (obbligatori) su schermo unico. Oltre all’abilità nello sparare, saltare o evitare i colpi, questo gioco richiede una componente di dialogo fra i giocatori i quali, non essendo a conoscenza dell’identità altrui, dovranno identificare i vari personaggi nel minor tempo possibile.
-USP= Il gioco sarà acquistabile presso il sito www.thetraitor.com. 
+Il gioco sarà acquistabile presso il sito www.thetraitor.com. 
 
 ## 2. MARKETING E REQUISITI TECNICI
 Il gioco è indirizzato ad un pubblico di tutte le età (a partire da un minimo di 12 anni).
 
 ## 3. CARATTERISTICHE DI GIOCO
 Il gioco è un multiplayer su schermo unico per un minimo e un massimo di 4 giocatori. Sono presenti 2 tipi di personaggi: il soldato, il cui obiettivo è trovare ed uccidere l’alieno, e l’alieno, che ha lo scopo di uccidere i soldati.
-L’assegnazione dei ruoli avverrà prima della partita: tutti i giocatori chiuderanno gli occhi e a turno apparirà sullo schermo l’immagine del personaggio con il suo ruolo (soldato o alieno). I giocatori apriranno gli occhi a turno per poter riconoscere il proprio personaggio senza che gli altri scoprano l’identità. 
-I 4 giocatori useranno la stessa tastiera con 3 tasti per il movimento: QWE per il giocatore 1 (“Q” movimento a sinistra, “W” salto, “E” movimento a destra), BNM per il giocatore 2 (“B” movimento a sinistra, “N” salto, “M” movimento a destra), frecce direzionali per il giocatore 3 e 123 del tastierino numerico per il giocatore 4 (“1” movimento a sinistra, “2” salto, “3” movimento a destra). La meccanica dello sparo avverrà automaticamente: ogni personaggio dispone di un timer di 10 secondi allo scadere dei quali l’arma sparerà. Per uccidere basta un colpo ed ogni personaggio ha una sola vita. Nel caso due personaggi si sparino contro, i proiettili (a meno che non siano soggetti a bonus) si distruggeranno a vicenda. La mappa è sviluppata su più livelli.
+I 4 giocatori useranno la stessa tastiera con 3 tasti per il movimento: QWE per il giocatore 1 (“Q” movimento a sinistra, “W” salto, “E” movimento a destra), BNM per il giocatore 2 (“B” movimento a sinistra, “N” salto, “M” movimento a destra), frecce direzionali per il giocatore 3 e 789 del tastierino numerico per il giocatore 4 (“7” movimento a sinistra, “8” salto, “9” movimento a destra). La meccanica dello sparo avverrà automaticamente: ogni personaggio dispone di un timer di 10 secondi allo scadere dei quali l’arma sparerà. Per uccidere basta un colpo ed ogni personaggio ha una sola vita. Nel caso due personaggi si sparino contro, i proiettili (a meno che non siano soggetti a bonus) si distruggeranno a vicenda. Ciò non accade se i due personaggi si trovano faccia a faccia: in questo caso infatti entrambi i personaggi verranno colpiti dai proiettili. Le mappe sono sviluppate su più livelli diversi per ognuna di esse.
 
 ## 4. OBIETTIVI
-Gli obiettivi variano per ogni fazione: lo scopo dei soldati è trovare ed eliminare l’alieno nei quattro minuti disponibili; lo scopo dell’alieno è uccidere tutti i soldati o sopravvivere per i quattro minuti di gioco. Per raggiungere gli obiettivi tutti i giocatori devono dialogare tra loro o per trovare l’alieno, o per non farsi scoprire.                                                                                                                                                   
-
-
-
+Gli obiettivi variano per ogni fazione: lo scopo dei soldati è trovare ed eliminare l’alieno nei quattro minuti disponibili; lo scopo dell’alieno è uccidere tutti i soldati o sopravvivere per i quattro minuti di gioco. Per raggiungere gli obiettivi tutti i giocatori devono dialogare tra loro o per trovare l’alieno, o per non farsi scoprire.
 
 ## 5. ENTITA’
 Il gioco ha principalmente 6 tipi di bonus, divisi in 3 parti:
@@ -58,7 +54,8 @@ Con il tasto INIZIO PARTITA si avvia la schermata di assegnazione dei personaggi
 - Il segnale acustico servirà anche come segnale per il giocatore 2 che dovrà aprire gli occhi. Si proseguirà così fino alla fine dei giocatori.
 
 Terminata l’assegnazione, il gioco avrà inizio. Per giocare è fondamentale la collaborazione tra i     membri della stessa fazione, ma al tempo stesso l’alieno non deve farsi scoprire. La partita dura   4 minuti oppure fino all’uccisione dell’alieno; la mappa è casuale fra tre ambienti: deserto,   vulcano o nuvole.
-Con il tasto CREDITI saranno visualizzati tutti i partecipanti alla creazione del gioco: il team di grafica, di         design e di programmazione.   
+Con il tasto CREDITI saranno visualizzati tutti i partecipanti alla creazione del gioco: il team di grafica, di         design e di programmazione..
+   
 
 
 
