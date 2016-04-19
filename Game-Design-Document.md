@@ -1,19 +1,20 @@
 # IL DOCUMENTO DI DESIGN
 
-1. IL CONCETTO DI GIOCO
+1. DESCRIZIONE DEL GIOCO
 2. MARKETING E REQUISITI TECNICI
 3. CARATTERISTICHE DI GIOCO
 4. OBIETTIVI
 5. ENTITA’ (BONUS, ARMI, ECC)
 6. TRAMA
-7. IL GIOCO
+7. GAMEPLAY
 
-## 1. IL CONCETTO DI GIOCO
+## 1. DESCRIZIONE DI GIOCO
 Il gioco è uno sparatutto in 2D su piattaforma fissa per 4 giocatori (obbligatori) su schermo unico. Oltre all’abilità nello sparare, saltare o evitare i colpi, questo gioco richiede una componente di dialogo fra i giocatori i quali, non essendo a conoscenza dell’identità altrui, dovranno identificare i vari personaggi nel minor tempo possibile.
-Il gioco sarà acquistabile presso il sito www.thetraitor.com. 
+ 
 
 ## 2. MARKETING E REQUISITI TECNICI
-Il gioco è indirizzato ad un pubblico di tutte le età (a partire da un minimo di 12 anni).
+Il gioco è indirizzato ad un pubblico di tutte le età (a partire da un minimo di 12 anni). 
+Il gioco sarà acquistabile presso il sito www.thetraitor.com.
 
 ## 3. CARATTERISTICHE DI GIOCO
 Il gioco è un multiplayer su schermo unico per un minimo e un massimo di 4 giocatori. Sono presenti 2 tipi di personaggi: il soldato, il cui obiettivo è trovare ed uccidere l’alieno, e l’alieno, che ha lo scopo di uccidere i soldati.
@@ -46,7 +47,7 @@ Il gioco ha principalmente 6 tipi di bonus, divisi in 3 parti:
 ## 6. TRAMA
 La storia è ambientata nel futuro. La terra è minacciata da un invasione aliena e solo tu e i tuoi compagni potete salvarla. Ma attenzione: l’alieno è in grado di mutare forma e confondersi con gli esseri umani, sarai in grado di salvare la terra risparmiando i tuoi compagni?
 
-## 7. IL GIOCO
+## 7. GAMEPLAY
 All’apertura del gioco compare il menù iniziale in cui saranno selezionabili 2 opzioni: INIZIO PARTITA e CREDITI. In alto a destra si può attivare o disattivare il volume mentre in alto a sinistra è presente il tasto per tornare alla schermata inziale del pc.
 Con il tasto INIZIO PARTITA si avvia la schermata di assegnazione dei personaggi che avverrà nel seguente modo: 
 - Apparirà una schermata a 4 sezioni, ogni sezione contiene l’immagine di un personaggio.
@@ -67,4 +68,3 @@ Durante la partita sarà possibile interrompere il gioco attraverso il menù di 
 
 Con il tasto CREDITI saranno visualizzati tutti i partecipanti alla creazione del gioco: il team di grafica, di design e di programmazione.
 
-# LO SAI TU
