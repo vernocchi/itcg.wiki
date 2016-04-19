@@ -68,7 +68,7 @@ Durante la partita sarà possibile interrompere il gioco attraverso il menù di 
 Con il tasto CREDITI saranno visualizzati tutti i partecipanti alla creazione del gioco: il team di grafica, di design e di programmazione.
 
 
-   **MORIRETE TUTTI**
+   **TI OSSERVO DIEGO**
 
 
 
