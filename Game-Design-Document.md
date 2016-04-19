@@ -66,3 +66,5 @@ Alla fine della partita si verrà reindirizzati al menù principale dove sarà p
 Durante la partita sarà possibile interrompere il gioco attraverso il menù di pausa (tasto collocato in alto a sinistra) dove sarà possibile attivare o disattivare l'audio ed uscire dalla partita.
 
 Con il tasto CREDITI saranno visualizzati tutti i partecipanti alla creazione del gioco: il team di grafica, di design e di programmazione.
+
+# LO SAI TU
