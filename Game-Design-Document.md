@@ -6,6 +6,7 @@
 4. OBIETTIVI
 5. ENTITA’ (BONUS, ARMI, ECC)
 6. TRAMA
+7. IL GIOCO
 
 ## 1. IL CONCETTO DI GIOCO
 Il gioco è uno sparatutto in 2D su piattaforma fissa per 4 giocatori (obbligatori) su schermo unico. Oltre all’abilità nello sparare, saltare o evitare i colpi, questo gioco richiede una componente di dialogo fra i giocatori i quali, non essendo a conoscenza dell’identità altrui, dovranno identificare i vari personaggi nel minor tempo possibile.
