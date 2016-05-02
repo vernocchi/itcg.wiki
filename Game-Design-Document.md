@@ -48,9 +48,9 @@ Il gioco ha principalmente 6 tipi di bonus, divisi in 3 parti:
 La storia è ambientata nel futuro. La terra è minacciata da un invasione aliena e solo tu e i tuoi compagni potete salvarla. Ma attenzione: l’alieno è in grado di mutare forma e confondersi con gli esseri umani, sarai in grado di salvare la terra risparmiando i tuoi compagni?
 
 ## 7. GAMEPLAY
-All’apertura del gioco compare il menù iniziale in cui saranno selezionabili 2 opzioni: INIZIO PARTITA e CREDITI. In alto a destra si può attivare o disattivare il volume mentre in alto a sinistra è presente il tasto per tornare alla schermata inziale del pc.
+All’apertura del gioco compare il menù iniziale in cui saranno selezionabili 2 opzioni: INIZIO PARTITA e CREDITI. In alto a destra si può attivare o disattivare il volume mentre in alto a sinistra è presente il tasto per uscire dal gioco.
 Con il tasto INIZIO PARTITA si avvia la schermata di assegnazione dei personaggi che avverrà nel seguente modo: 
-- Apparirà una schermata a 4 sezioni, ogni sezione contiene l’immagine di un personaggio.
+- Apparirà una schermata a 4 sezioni, ogni sezione contenente l’immagine di un personaggio.
 - Il gioco dirà di chiudere gli occhi a tutti i giocatori tranne al giocatore 1.
 - Dopo un countdown di 3 secondi apparirà il ruolo del giocatore nella sua sezione, che rimarrà a video per 3 secondi allo scadere dei quali sarà richiesto al giocatore 1 di chiudere gli occhi con un segnale acustico e verrà oscurata la sua sezione, in modo da non far più vedere il suo ruolo.
 - Il segnale acustico servirà anche come segnale per il giocatore 2 che dovrà aprire gli occhi. Si proseguirà così fino alla fine dei giocatori.
