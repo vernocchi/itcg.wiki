@@ -21,7 +21,7 @@ Il gioco è un multiplayer su schermo unico per un minimo e un massimo di 4 gioc
 I 4 giocatori useranno la stessa tastiera con 3 tasti per il movimento: QWE per il giocatore 1 (“Q” movimento a sinistra, “W” salto, “E” movimento a destra), BNM per il giocatore 2 (“B” movimento a sinistra, “N” salto, “M” movimento a destra), frecce direzionali per il giocatore 3 e 789 del tastierino numerico per il giocatore 4 (“7” movimento a sinistra, “8” salto, “9” movimento a destra). La meccanica dello sparo avverrà automaticamente: ogni personaggio dispone di un timer di 10 secondi allo scadere dei quali l’arma sparerà. Per uccidere basta un colpo ed ogni personaggio ha una sola vita. Nel caso due personaggi si sparino contro, i proiettili (a meno che non siano soggetti a bonus) si distruggeranno a vicenda. Ciò non accade se i due personaggi si trovano faccia a faccia: in questo caso infatti entrambi i personaggi verranno colpiti dai proiettili. Le mappe sono sviluppate su più livelli diversi per ognuna di esse.
 
 ## 4. OBIETTIVI
-Gli obiettivi variano per ogni fazione: lo scopo dei soldati è trovare ed eliminare l’alieno nei quattro minuti disponibili; lo scopo dell’alieno è uccidere tutti i soldati o sopravvivere per i quattro minuti di gioco. Per raggiungere gli obiettivi tutti i giocatori devono dialogare tra loro o per trovare l’alieno, o per non farsi scoprire.
+Gli obiettivi variano per ogni fazione: lo scopo dei soldati è trovare ed eliminare l’alieno nei tre minuti disponibili; lo scopo dell’alieno è uccidere tutti i soldati o sopravvivere per i quattro minuti di gioco. Per raggiungere gli obiettivi tutti i giocatori devono dialogare tra loro o per trovare l’alieno, o per non farsi scoprire.
 
 ## 5. ENTITA’
 Il gioco ha principalmente 6 tipi di bonus, divisi in 3 parti:
@@ -48,7 +48,8 @@ Il gioco ha principalmente 6 tipi di bonus, divisi in 3 parti:
 La storia è ambientata nel futuro. La terra è minacciata da un invasione aliena e solo tu e i tuoi compagni potete salvarla. Ma attenzione: l’alieno è in grado di mutare forma e confondersi con gli esseri umani, sarai in grado di salvare la terra risparmiando i tuoi compagni?
 
 ## 7. GAMEPLAY
-All’apertura del gioco compare il menù iniziale in cui saranno selezionabili 2 opzioni: INIZIO PARTITA e CREDITI. In alto a destra si può attivare o disattivare il volume mentre in alto a sinistra è presente il tasto per uscire dal gioco.
+All’apertura del gioco compare il menù iniziale in cui saranno selezionabili 4 opzioni: INIZIO PARTITA, CREDITI, COMANDI e ESCI.
+
 Con il tasto INIZIO PARTITA si avvia la schermata di assegnazione dei personaggi che avverrà nel seguente modo: 
 - Apparirà una schermata a 4 sezioni, ogni sezione contenente l’immagine di un personaggio.
 - Il gioco dirà di chiudere gli occhi a tutti i giocatori tranne al giocatore 1.
@@ -64,7 +65,9 @@ Ci sono tre conclusioni possibili:
 
 Alla fine della partita si verrà reindirizzati al menù principale dove sarà possibile avviare una nuova partita o uscire dal gioco.
 
-Durante la partita sarà possibile interrompere il gioco attraverso il menù di pausa (tasto collocato in alto a sinistra) dove sarà possibile attivare o disattivare l'audio ed uscire dalla partita.
+Durante la partita sarà possibile interrompere il gioco attraverso il menù di pausa (tasto collocato in alto a sinistra).
 
-Con il tasto CREDITI saranno visualizzati tutti i partecipanti alla creazione del gioco: il team di grafica, di design e di programmazione.
+Con il tasto CREDITI saranno visualizzati tutti i partecipanti alla creazione del gioco: il team di grafica, di design, di programmazione e gli sviluppatori del sito.
+
+Con il tasto COMANDI verrà aperto l'elenco dei vari tasti da utilizzare e le varie meccaniche di gioco.
 
